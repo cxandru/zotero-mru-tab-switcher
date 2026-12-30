@@ -1,0 +1,15 @@
+{
+	"manifest_version": 2,
+	"name": "MRU Tab Switcher",
+	"version": "0.1.3",
+	"description": "Ctrl+Tab cycles Zotero tabs in most-recently-used order, Firefox-style, with a titles-only overlay. Hold Ctrl and tap Tab / Shift+Tab to walk the stack, or click a title; release Ctrl to commit. Order persists across restarts.",
+	"author": "prototype",
+	"applications": {
+		"zotero": {
+			"id": "mru-tab-switcher@prototype.example",
+			"update_url": "https://example.com/mru-tab-switcher/updates.json",
+			"strict_min_version": "7.0",
+			"strict_max_version": "8.*"
+		}
+	}
+}
